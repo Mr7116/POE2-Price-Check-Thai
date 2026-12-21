@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self'" />
+  <title>PoE2 Price Check</title>
+  <link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div class="panel">
+    <header>
+      <img id="icon" class="icon" alt="" hidden />
+      <div class="titles">
+        <div id="name" class="name">-</div>
+        <div id="sub" class="sub"></div>
+      </div>
+      <button id="close" title="ปิด (Esc)">✕</button>
+    </header>
+
+    <section class="body">
+      <div id="price" class="price-box">
+        <div class="loading">กำลังหาราคา...</div>
+      </div>
+
+      <details id="raw-box">
+        <summary>ข้อความไอเทม</summary>
+        <pre id="raw"></pre>
+      </details>
+    </section>
+
+    <footer id="footer"></footer>
+  </div>
+  <script src="overlay.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "name": "poe2-price",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Path of Exile 2 price check overlay: hover an item, press Ctrl+D",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && electron .",
+    "dev": "npm run build && cross-env POE2PC_DEBUG=1 electron .",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\"",
+    "dist": "npm run build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "koffi": "^3.5.1",
+    "uiohook-napi": "^1.5.5"
+  },
+  "author": "poe2-price",
+  "build": {
+    "appId": "local.poe2-price",
+    "productName": "PoE2 Price Check",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/main/**",
+      "dist/preload*.js",
+      "renderer/**",
+      "assets/**",
+      "package.json",
+      "!dist/test/**"
+    ],
+    "asarUnpack": [
+      "node_modules/koffi/**",
+      "node_modules/uiohook-napi/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "PoE2 Price Check",
+      "runAfterFinish": true
+    },
+    "npmRebuild": false
+  }
+}

@@ -1,0 +1,10 @@
+Item Class: Body Armours
+Rarity: Unique
+Temporalis
+Silk Robe
+--------
+Energy Shield: 200
+--------
+Item Level: 80
+--------
+Corrupted

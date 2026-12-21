@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+  <title>PoE2 Price Check - ตั้งค่า</title>
+  <link rel="stylesheet" href="settings.css" />
+</head>
+<body>
+  <h1>PoE2 Price Check</h1>
+  <p class="sub">ชี้ไอเทมในเกมแล้วกดคีย์ลัดเพื่อดูราคา</p>
+
+  <label class="field">
+    <span>ลีก</span>
+    <select id="league"></select>
+    <small id="league-note"></small>
+  </label>
+
+  <label class="field">
+    <span>คีย์ลัดเช็คราคา</span>
+    <select id="hotkey"></select>
+    <small>ทำงานเฉพาะตอนเกมเป็นหน้าต่างหลัก และเกมจะไม่ได้รับปุ่มนี้</small>
+  </label>
+
+  <label class="check">
+    <input type="checkbox" id="login" />
+    <span>เปิดโปรแกรมอัตโนมัติเมื่อเข้า Windows</span>
+  </label>
+
+  <div class="tips">
+    <b>ข้อควรรู้</b>
+    <ul>
+      <li>ตั้งเกมเป็น <b>Windowed Fullscreen</b> หน้าต่างราคาจึงจะขึ้นทับเกมได้</li>
+      <li>ปิดหน้าต่างราคา: คลิกที่อื่น หรือกด Esc</li>
+      <li>โปรแกรมทำงานอยู่ที่ไอคอนมุมขวาล่าง (tray) คลิกขวาเพื่อออก</li>
+    </ul>
+  </div>
+
+  <footer>
+    <span id="status"></span>
+    <span id="version"></span>
+    <button id="done">ปิด</button>
+  </footer>
+  <script src="settings.js"></script>
+</body>
+</html>

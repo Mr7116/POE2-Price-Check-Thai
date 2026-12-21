@@ -1,0 +1,11 @@
+Item Class: Skill Gems
+Rarity: Gem
+Skewer
+--------
+Spear, Attack, Melee
+Level: 15 (Max)
+Quality: +12% (augmented)
+--------
+Requires: Level 60
+--------
+Dash forward and skewer an enemy.
