@@ -34,7 +34,15 @@ jobs:
 
       - run: npm test
 
-      - name: Build installer and publish release
-        run: npx electron-builder --win --publish always
+      - name: Build installer
+        run: npx electron-builder --win --publish never
+
+      # Upload with the GitHub CLI (preinstalled on the runner): only the .exe goes on the release.
+      - name: Create release and upload installer
+        shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" release/*.exe --clobber
