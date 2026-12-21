@@ -60,6 +60,14 @@
       "shortcutName": "PoE2 Price Check",
       "runAfterFinish": true
     },
-    "npmRebuild": false
+    "npmRebuild": false,
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Mr7116",
+        "repo": "POE2-Price-Check-Thai",
+        "releaseType": "release"
+      }
+    ]
   }
 }

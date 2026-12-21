@@ -36,3 +36,15 @@ npm run dist
 
 - ตั้งค่า (ลีก, คีย์ลัด, เปิดพร้อม Windows): คลิกไอคอนลูกแก้วบรอนซ์ที่ tray หรือเปิดโปรแกรมซ้ำ
 - ไอคอนลูกแก้วบรอนซ์แบบพิกเซลอาร์ต วาดขึ้นใหม่ด้วยโค้ด (`node scripts/make-icon.js`) ไม่ได้ใช้ภาพจากเกม
+
+## ออก release ใหม่ (GitHub build ให้อัตโนมัติ)
+
+1. แก้ `"version"` ใน `package.json` เช่น `0.1.2` แล้ว commit
+2. สร้าง tag ให้ตรงกับเวอร์ชันแล้ว push:
+   ```
+   git tag v0.1.2
+   git push origin main v0.1.2
+   ```
+3. GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)) จะรันเทสต์ build ตัวติดตั้ง แล้วสร้าง release พร้อมแนบ `.exe` ให้ (ราว 5-10 นาที ดูได้ที่แท็บ Actions)
+
+ถ้า tag ไม่ตรงกับเวอร์ชันใน `package.json` workflow จะหยุดและไม่สร้าง release
