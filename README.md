@@ -34,5 +34,5 @@ npm run dist
 ได้ไฟล์ `release/PoE2 Price Check Setup <version>.exe` ติดตั้งแบบรายผู้ใช้ (ไม่ต้องใช้สิทธิ์ admin)
 ไฟล์ยังไม่ได้เซ็นชื่อ Windows SmartScreen จึงอาจเตือน ให้กด "More info" → "Run anyway"
 
-- ตั้งค่า (ลีก, คีย์ลัด, เปิดพร้อม Windows): คลิกไอคอน Exalted Orb ที่ tray หรือเปิดโปรแกรมซ้ำ
-- ไอคอนโปรแกรมเป็นภาพ Exalted Orb ของ Grinding Gear Games ใช้ส่วนตัวได้ แต่อย่านำไปแจกจ่ายต่อ
+- ตั้งค่า (ลีก, คีย์ลัด, เปิดพร้อม Windows): คลิกไอคอนลูกแก้วบรอนซ์ที่ tray หรือเปิดโปรแกรมซ้ำ
+- ไอคอนลูกแก้วบรอนซ์แบบพิกเซลอาร์ต วาดขึ้นใหม่ด้วยโค้ด (`node scripts/make-icon.js`) ไม่ได้ใช้ภาพจากเกม
